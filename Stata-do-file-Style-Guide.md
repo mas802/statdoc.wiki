@@ -1,5 +1,7 @@
-Stata do file Style Guide
+Stata do file Style Guide 
 =========================
+
+(work in progress)
 
 Statdoc tries to extract as much information out of existing do files as possible. However there are a few rules, that make its job much easier.
 
@@ -40,4 +42,7 @@ There are a few keywords that are best avoided as variable names such as *if*, *
 
 The star sign (*) is heavily overloaded with functionality in Stata, it denotes multiplication, variable name wildcards and comments. In the environment of Statdoc where the full data set is not necessarily known at the time of parsing this can lead to ambigious results, if in doubt, Statdoc will consider * as NOT comment indicators. Hence use // whenever possible.
 
- 
+6. Write a single log file per do file
+======================================
+
+Statdoc will automatically link up the log file to this do file.
