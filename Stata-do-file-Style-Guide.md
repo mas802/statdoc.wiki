@@ -32,17 +32,23 @@ To help statdoc to properly identify files, use a single ```cd``` command at the
 
 Always enclose paths and filenames in quotes to allow Statdoc to properly identify them. Usually it also good advice to avoid spaces and special characters (except maybe _) in paths and file names.
 
-4. Don't use keywords as variable names
+4. Use forward slashes "/" instead of backward slashes "\" in path names
+---
+
+As do files are able to run on multiple platforms, the format of the path matters. Since unfortunately backward slashes cause problems on *nix based platforms, using forward slashes is the only platform independent way to go.
+
+
+5. Don't use keywords as variable names
 ---
 
 There are a few keywords that are best avoided as variable names such as *if*, *using*, *weight* as it might confuse the parser. It is also recommended to use unique, descriptive variable names that do no denote common Stata commands.
 
-5. Use // instead of * to mark one-line comments
+6. Use // instead of * to mark one-line comments
 ---
 
 The star sign (*) is heavily overloaded with functionality in Stata, it denotes multiplication, variable name wildcards and comments. In the environment of Statdoc where the full data set is not necessarily known at the time of parsing this can lead to ambigious results, if in doubt, Statdoc will consider * as NOT comment indicators. Hence use // whenever possible.
 
-6. Write a single log file per do file
+7. Write a single log file per do file
 ---
 
 Statdoc will automatically link up the log file to this do file.
