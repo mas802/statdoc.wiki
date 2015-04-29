@@ -8,7 +8,7 @@ Statdoc tries to extract as much information out of existing do files as possibl
 1. Use a descriptive document comment in the header.
 ---
 
-Statdoc supports javadoc style comments (enclosed in /** */). For the header information they follow this format:
+Statdoc supports javadoc style comments (enclosed in /** */, note the double ** to differentiate it from a normal comments). For the header information they follow this format:
 
 ```
 /**
@@ -30,18 +30,18 @@ To help statdoc to properly identify files, use a single ```cd``` command at the
 3. Use quotes " around paths and file names
 ---
 
-Always enclose paths and filenames in quotes to allow Statdoc to properly identify them. Usually it also good advice to avoid spaces and special characters (except maybe _) in paths and file names.
+Always enclose paths and filenames in quotes to allow Statdoc to properly identify them. Usually it is also good advice to avoid spaces and special characters (except maybe _) in paths and file names.
 
 4. Use forward slashes "/" instead of backward slashes "\" in path names
 ---
 
-As do files are able to run on multiple platforms, the format of the path matters. Since unfortunately backward slashes cause problems on *nix based platforms, using forward slashes is the only platform independent way to go.
+As do files are able to run on multiple platforms, the format of the path matters. Since unfortunately backward slashes cause problems on *nix based platforms, using forward slashes is the only platform independent way to make this work.
 
 
 5. Don't use keywords as variable names
 ---
 
-There are a few keywords that are best avoided as variable names such as *if*, *using*, *weight* as it might confuse the parser. It is also recommended to use unique, descriptive variable names that do no denote common Stata commands.
+There are a few keywords that are best avoided as variable names such as *if*, *using*, *weight* as it might confuse the parser. It is also recommended to use unique, descriptive variable names that do not denote common Stata commands.
 
 6. Use // instead of * to mark one-line comments
 ---
