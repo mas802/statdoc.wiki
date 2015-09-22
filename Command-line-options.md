@@ -1,4 +1,4 @@
-Statdoc accespts the following command line options:
+Statdoc accepts the following command line options:
 
 | switch              | argument | effect|
 |---|---|---|
