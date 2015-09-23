@@ -1,0 +1,1 @@
+<img src="https://raw.githubusercontent.com/mas802/statdoc/master/res/logo/logo_512.png" width="128" />  
